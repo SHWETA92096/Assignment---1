@@ -1,0 +1,2 @@
+a = "Hello ! \"Myself Shweta\"\nCurrently I am pursuing my bachelors degree in computer Science\nFrom Smt.K.G Mittal College\nI Have Basic Knowledge of :\nPYTHON\tHTML\tCSS\tJavascript\nProjects File Path: C:\\Shweta\\Document\\Projects"
+print(a)
